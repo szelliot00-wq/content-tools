@@ -1,0 +1,18 @@
+# Quantum deadlines move up, and AI targets government agencies
+
+Video ID: `_S9hfFa-REU`
+
+## Summary
+This episode of IBM's Security Intelligence podcast covers three major cybersecurity stories: CISA's response to AI-powered agentic offensive frameworks (AOFs) attacking government agencies, a supply-chain credential theft campaign called React2Keys, and an urgent call to accelerate post-quantum cryptography migration. Expert panelists Dave McGinnis and Jeff Crume analyze the AI arms race between attackers and defenders, while IBM Fellow J.R. Rao explains why the quantum cryptography deadline has effectively moved up due to AI-assisted cryptanalysis.
+
+## Key insights
+- **AOFs democratize cyberattacks**: Agentic Offensive Frameworks like Xbow, PentestGPT, and HexStrike lower the skill bar for attackers dramatically — the bottom tier of hackers can now operate at the level of the middle tier, and agents work tirelessly at scale.
+- **Government agencies are high-value, under-resourced targets**: CISA confirmed AOF attacks across federal, state, local, and critical infrastructure organizations, but government agencies are chronically underfunded relative to the threat they face.
+- **The defense is the same, just faster**: Attackers aren't using alien technology — they're exploiting known vulnerabilities at higher velocity. Defenders need the same AI-powered force multipliers: automated pen testing, vulnerability scanning, and post-breach investigation.
+- **React2Keys shows AI-enhanced credential harvesting**: Attackers exploited a Node.js RCE vulnerability and used Claude, Gemini, and other AI tools to automatically validate and prioritize 900,000 stolen credential files across ~400 organizations in just 10 days — billing victims for the AI usage via stolen API tokens.
+- **Hard-coded credentials remain a critical failure**: Many breaches in the React2Keys campaign likely succeeded because credentials were hard-coded into code. Secrets management vaults are a known, available solution that organizations still aren't consistently using.
+- **AI is accelerating cryptanalytic breakthroughs**: OpenAI, Anthropic, and the NSA all issued warnings within days of each other that AI is now discovering cryptographic weaknesses at unprecedented speed, compressing the assumed safe window before quantum computers become a threat.
+- **NSA says migrate NOW**: The NSA's December 2nd advisory calls for *immediate* transition to post-quantum cryptography (ML-KEM, ML-DSA, SL-DSA), not waiting for quantum computers to arrive. OpenAI and Anthropic announced they'd complete their own migrations by H1 2027.
+- **Five steps to quantum readiness**: (1) Build a cryptographic inventory/CBOM, (2) prioritize by business risk, (3) develop and start a migration roadmap, (4) build crypto agility/resilience into architecture, and (5) audit your supply chain — your quantum readiness is only as strong as your vendors'.
+- **Cyber insurance gap in retail**: Only 43% of small-to-medium retailers carry cyber insurance vs. 81% in financial services. AI-driven attacks are pressuring insurers to tighten underwriting requirements, which may ultimately force better security hygiene.
+- **Ransomware defense is known but ignored**: Immutable backups defeat encryption-based ransomware; encryption of your own data defeats exfiltration-based ransomware. The fundamentals work — the industry just isn't applying them consistently.
