@@ -16,24 +16,23 @@
         - listitem [level=1]
           - link "Company" [ref=e81]
         - listitem [level=1]
-          - generic
-            - generic [ref=e101] clickable [cursor:pointer]
+          - StaticText ""
         - listitem [level=1]
-          - link "Login" [ref=e102]
-          - generic [ref=e103] clickable [cursor:pointer]
-            - link "" [ref=e227]
+          - link "Log In" [ref=e82]
+          - generic [ref=e102] clickable [cursor:pointer]
+            - link "" [ref=e227]
   - generic
     - heading "Shop" [level=1, ref=e23]
     - list
       - listitem [level=1]
-        - link "Companies & Organisations" [ref=e82]
+        - link "Companies & Organisations" [ref=e83]
       - listitem [level=1]
-        - link "Teaching & Research" [ref=e83]
+        - link "Teaching & Research" [ref=e84]
       - listitem [level=1]
-        - link "Individuals" [ref=e84]
+        - link "Individuals" [ref=e85]
 - generic
   - generic
-    - heading "Products:" [level=3, ref=e19]
+    - heading "Products:" [level=2, ref=e19]
     - list
       - listitem [level=1]
         - StaticText "Oxygen XML Editor"
@@ -80,272 +79,334 @@
       - StaticText "New License & Subscriptions"
       - generic
         - generic
-          - link "Oxygen XML Editor" [ref=e104]
+          - link "Oxygen XML Editor" [ref=e103]
           - paragraph
           - paragraph
-            - link "Read the End User License Agreement" [ref=e105]
+            - link "Read the End User License Agreement" [ref=e104]
         - generic
           - StaticText "User-based"
-          - link "" [ref=e85]
+          - link "Perpetual named user licenses for Oxygen XML products require a one-time payment for lifetime use. New licenses and upgrades can include a 1 or 2-year SMP option. The subscription model allows use for 1 year, providing full access to all features during that time." [ref=e86]
         - paragraph
           - StaticText "Enterprise (AI-ready)"
-          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e86]
+          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e87]
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€1,465"
-        - generic [ref=e106] clickable [cursor:pointer]
+        - generic [ref=e105] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e107]
+        - link "read more about Oxygen XML Editor Enterprise (AI-ready) with 1 year Support & Maintenance Pack(SMP)" [ref=e106]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Enterprise (AI-ready) with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€1,678"
-        - generic [ref=e108] clickable [cursor:pointer]
+        - generic [ref=e107] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e109]
+        - link "read more about Oxygen XML Editor Enterprise (AI-ready) with 2 years Support & Maintenance Pack(SMP)" [ref=e108]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Enterprise (AI-ready) with 2 years Support & Maintenance Pack(SMP)"
         - StaticText "RECOMMENDED"
         - StaticText "12-month Subscription"
         - StaticText "€53/month"
         - StaticText "billed annually"
-        - generic [ref=e110] clickable [cursor:pointer]
+        - generic [ref=e109] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e111]
+        - link "read more about Oxygen XML Editor Enterprise (AI-ready) 12-month Subscription" [ref=e110]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Enterprise (AI-ready) 12-month Subscription"
         - paragraph
           - StaticText "Professional"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€942"
-        - generic [ref=e112] clickable [cursor:pointer]
+        - generic [ref=e111] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e113]
+        - link "read more about Oxygen XML Editor Professional with 1 year Support & Maintenance Pack(SMP)" [ref=e112]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Professional with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€1,080"
-        - generic [ref=e114] clickable [cursor:pointer]
+        - generic [ref=e113] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e115]
+        - link "read more about Oxygen XML Editor Professional with 2 years Support & Maintenance Pack(SMP)" [ref=e114]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Professional with 2 years Support & Maintenance Pack(SMP)"
         - StaticText "RECOMMENDED"
         - StaticText "12-month Subscription"
         - StaticText "€34/month"
         - StaticText "billed annually"
-        - generic [ref=e116] clickable [cursor:pointer]
+        - generic [ref=e115] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e117]
+        - link "read more about Oxygen XML Editor Professional 12-month Subscription" [ref=e116]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Professional 12-month Subscription"
         - generic
           - StaticText "Floating"
-          - link "" [ref=e87]
+          - link "Floating licenses for Oxygen XML products require a one-time payment for lifetime use. New licenses and upgrades can include a 1 or 2-year SMP option." [ref=e88]
         - paragraph
           - StaticText "Enterprise (AI-ready)"
-          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e88]
+          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e89]
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€4,397"
-        - generic [ref=e118] clickable [cursor:pointer]
+        - generic [ref=e117] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e119]
+        - link "read more about Oxygen XML Editor Enterprise Floating (AI-ready) with 1 year Support & Maintenance Pack(SMP)" [ref=e118]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Enterprise Floating (AI-ready) with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€5,037"
-        - generic [ref=e120] clickable [cursor:pointer]
+        - generic [ref=e119] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e121]
+        - link "read more about Oxygen XML Editor Enterprise Floating (AI-ready) with 2 years Support & Maintenance Pack(SMP)" [ref=e120]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Enterprise Floating (AI-ready) with 2 years Support & Maintenance Pack(SMP)"
         - paragraph
           - StaticText "Professional"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€2,827"
-        - generic [ref=e122] clickable [cursor:pointer]
+        - generic [ref=e121] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e123]
+        - link "read more about Oxygen XML Editor Professional Floating with 1 year Support & Maintenance Pack(SMP)" [ref=e122]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Professional Floating with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€3,240"
-        - generic [ref=e124] clickable [cursor:pointer]
+        - generic [ref=e123] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e125]
+        - link "read more about Oxygen XML Editor Professional Floating with 2 years Support & Maintenance Pack(SMP)" [ref=e124]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Editor Professional Floating with 2 years Support & Maintenance Pack(SMP)"
         - generic
-          - link "Oxygen XML Developer" [ref=e126]
+          - link "Oxygen XML Developer" [ref=e125]
           - paragraph
           - paragraph
-            - link "Read the End User License Agreement" [ref=e127]
+            - link "Read the End User License Agreement" [ref=e126]
         - generic
           - StaticText "User-based"
-          - link "" [ref=e89]
+          - link "Perpetual named user licenses for Oxygen XML products require a one-time payment for lifetime use. New licenses and upgrades can include a 1 or 2-year SMP option. The subscription model allows use for 1 year, providing full access to all features during that time." [ref=e90]
         - paragraph
           - StaticText "Enterprise (AI-ready)"
-          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e90]
+          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e91]
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€647"
-        - generic [ref=e128] clickable [cursor:pointer]
+        - generic [ref=e127] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e129]
+        - link "read more about Oxygen XML Developer Enterprise (AI-ready) with 1 year Support & Maintenance Pack(SMP)" [ref=e128]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Enterprise (AI-ready) with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€745"
-        - generic [ref=e130] clickable [cursor:pointer]
+        - generic [ref=e129] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e131]
+        - link "read more about Oxygen XML Developer Enterprise (AI-ready) with 2 years Support & Maintenance Pack(SMP)" [ref=e130]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Enterprise (AI-ready) with 2 years Support & Maintenance Pack(SMP)"
         - StaticText "RECOMMENDED"
         - StaticText "12-month Subscription"
         - StaticText "€23/month"
         - StaticText "billed annually"
-        - generic [ref=e132] clickable [cursor:pointer]
+        - generic [ref=e131] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e133]
+        - link "read more about Oxygen XML Developer Enterprise (AI-ready) 12-month Subscription" [ref=e132]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Enterprise (AI-ready) 12-month Subscription"
         - paragraph
           - StaticText "Professional"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€458"
-        - generic [ref=e134] clickable [cursor:pointer]
+        - generic [ref=e133] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e135]
+        - link "read more about Oxygen XML Developer Professional with 1 year Support & Maintenance Pack(SMP)" [ref=e134]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Professional with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€528"
-        - generic [ref=e136] clickable [cursor:pointer]
+        - generic [ref=e135] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e137]
+        - link "read more about Oxygen XML Developer Professional with 2 years Support & Maintenance Pack(SMP)" [ref=e136]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Professional with 2 years Support & Maintenance Pack(SMP)"
         - StaticText "RECOMMENDED"
         - StaticText "12-month Subscription"
         - StaticText "€16/month"
         - StaticText "billed annually"
-        - generic [ref=e138] clickable [cursor:pointer]
+        - generic [ref=e137] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e139]
+        - link "read more about Oxygen XML Developer Professional 12-month Subscription" [ref=e138]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Professional 12-month Subscription"
         - generic
           - StaticText "Floating"
-          - link "" [ref=e91]
+          - link "Floating licenses for Oxygen XML products require a one-time payment for lifetime use. New licenses and upgrades can include a 1 or 2-year SMP option." [ref=e92]
         - paragraph
           - StaticText "Enterprise (AI-ready)"
-          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e92]
+          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e93]
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€1,940"
-        - generic [ref=e140] clickable [cursor:pointer]
+        - generic [ref=e139] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e141]
+        - link "read more about Oxygen XML Developer Enterprise Floating (AI-ready) with 1 year Support & Maintenance Pack(SMP)" [ref=e140]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Enterprise Floating (AI-ready) with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€2,235"
-        - generic [ref=e142] clickable [cursor:pointer]
+        - generic [ref=e141] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e143]
+        - link "read more about Oxygen XML Developer Enterprise Floating (AI-ready) with 2 years Support & Maintenance Pack(SMP)" [ref=e142]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Enterprise Floating (AI-ready) with 2 years Support & Maintenance Pack(SMP)"
         - paragraph
           - StaticText "Professional"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€1,371"
-        - generic [ref=e144] clickable [cursor:pointer]
+        - generic [ref=e143] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e145]
+        - link "read more about Oxygen XML Developer Professional Floating with 1 year Support & Maintenance Pack(SMP)" [ref=e144]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Professional Floating with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€1,579"
-        - generic [ref=e146] clickable [cursor:pointer]
+        - generic [ref=e145] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e147]
+        - link "read more about Oxygen XML Developer Professional Floating with 2 years Support & Maintenance Pack(SMP)" [ref=e146]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Developer Professional Floating with 2 years Support & Maintenance Pack(SMP)"
         - generic
-          - link "Oxygen XML Author" [ref=e148]
+          - link "Oxygen XML Author" [ref=e147]
           - paragraph
           - paragraph
-            - link "Read the End User License Agreement" [ref=e149]
+            - link "Read the End User License Agreement" [ref=e148]
         - generic
           - StaticText "User-based"
-          - link "" [ref=e93]
+          - link "Perpetual named user licenses for Oxygen XML products require a one-time payment for lifetime use. New licenses and upgrades can include a 1 or 2-year SMP option. The subscription model allows use for 1 year, providing full access to all features during that time." [ref=e94]
         - paragraph
           - StaticText "Enterprise (AI-ready)"
-          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e94]
+          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e95]
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€1,144"
-        - generic [ref=e150] clickable [cursor:pointer]
+        - generic [ref=e149] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e151]
+        - link "read more about Oxygen XML Author Enterprise (AI-ready) with 1 year Support & Maintenance Pack(SMP)" [ref=e150]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Enterprise (AI-ready) with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€1,305"
-        - generic [ref=e152] clickable [cursor:pointer]
+        - generic [ref=e151] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e153]
+        - link "read more about Oxygen XML Author Enterprise (AI-ready) with 2 years Support & Maintenance Pack(SMP)" [ref=e152]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Enterprise (AI-ready) with 2 years Support & Maintenance Pack(SMP)"
         - StaticText "RECOMMENDED"
         - StaticText "12-month Subscription"
         - StaticText "€41/month"
         - StaticText "billed annually"
-        - generic [ref=e154] clickable [cursor:pointer]
+        - generic [ref=e153] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e155]
+        - link "read more about Oxygen XML Author Enterprise (AI-ready) 12-month Subscription" [ref=e154]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Enterprise (AI-ready) 12-month Subscription"
         - paragraph
           - StaticText "Professional"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€775"
-        - generic [ref=e156] clickable [cursor:pointer]
+        - generic [ref=e155] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e157]
+        - link "read more about Oxygen XML Author Professional with 1 year Support & Maintenance Pack(SMP)" [ref=e156]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Professional with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€886"
-        - generic [ref=e158] clickable [cursor:pointer]
+        - generic [ref=e157] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e159]
+        - link "read more about Oxygen XML Author Professional with 2 years Support & Maintenance Pack(SMP)" [ref=e158]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Professional with 2 years Support & Maintenance Pack(SMP)"
         - StaticText "RECOMMENDED"
         - StaticText "12-month Subscription"
         - StaticText "€28/month"
         - StaticText "billed annually"
-        - generic [ref=e160] clickable [cursor:pointer]
+        - generic [ref=e159] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e161]
+        - link "read more about Oxygen XML Author Professional 12-month Subscription" [ref=e160]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Professional 12-month Subscription"
         - generic
           - StaticText "Floating"
-          - link "" [ref=e95]
+          - link "Floating licenses for Oxygen XML products require a one-time payment for lifetime use. New licenses and upgrades can include a 1 or 2-year SMP option." [ref=e96]
         - paragraph
           - StaticText "Enterprise (AI-ready)"
-          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e96]
+          - button "This license unlocks the enterprise functionality of the Oxygen AI Positron add-on, by allowing you to connect to your preferred AI service. Your AI service account may incur additional costs." [ref=e97]
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€3,433"
-        - generic [ref=e162] clickable [cursor:pointer]
+        - generic [ref=e161] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e163]
+        - link "read more about Oxygen XML Author Enterprise Floating (AI-ready) with 1 year Support & Maintenance Pack(SMP)" [ref=e162]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Enterprise Floating (AI-ready) with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€3,917"
-        - generic [ref=e164] clickable [cursor:pointer]
+        - generic [ref=e163] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e165]
+        - link "read more about Oxygen XML Author Enterprise Floating (AI-ready) with 2 years Support & Maintenance Pack(SMP)" [ref=e164]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Enterprise Floating (AI-ready) with 2 years Support & Maintenance Pack(SMP)"
         - paragraph
           - StaticText "Professional"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "€2,321"
-        - generic [ref=e166] clickable [cursor:pointer]
+        - generic [ref=e165] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e167]
+        - link "read more about Oxygen XML Author Professional Floating with 1 year Support & Maintenance Pack(SMP)" [ref=e166]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Professional Floating with 1 year Support & Maintenance Pack(SMP)"
         - StaticText "Perpetual License & 2-year SMP"
         - StaticText "€2,649"
-        - generic [ref=e168] clickable [cursor:pointer]
+        - generic [ref=e167] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e169]
+        - link "read more about Oxygen XML Author Professional Floating with 2 years Support & Maintenance Pack(SMP)" [ref=e168]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML Author Professional Floating with 2 years Support & Maintenance Pack(SMP)"
         - generic
-          - link "Oxygen JSON Editor" [ref=e170]
+          - link "Oxygen JSON Editor" [ref=e169]
           - paragraph
           - paragraph
-            - link "Read the End User License Agreement" [ref=e171]
+            - link "Read the End User License Agreement" [ref=e170]
         - generic
           - StaticText "User-based"
-          - link "" [ref=e97]
+          - link "The subscription model allows use for 1 year, providing full access to all features during that time." [ref=e98]
         - StaticText "RECOMMENDED"
         - StaticText "12-month Subscription"
         - StaticText "€7/month"
         - StaticText "billed annually"
-        - generic [ref=e172] clickable [cursor:pointer]
+        - generic [ref=e171] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e173]
+        - link "read more about Oxygen JSON Editor 12-month Subscription" [ref=e172]
+          - StaticText "read more"
+          - StaticText "about Oxygen JSON Editor 12-month Subscription"
         - generic
-          - link "Oxygen XML Web Author" [ref=e174]
+          - link "Oxygen XML Web Author" [ref=e173]
           - paragraph
-            - link "Read the End User License Agreement" [ref=e175]
+            - link "Read the End User License Agreement" [ref=e174]
           - paragraph
         - paragraph
           - StaticText "Pricing and licensing options are listed on the product buy page."
         - link "See Web Author pricing" [ref=e73]
           - StaticText "See Web Author pricing"
         - generic
-          - link "Oxygen Content Fusion" [ref=e176]
+          - link "Oxygen Content Fusion" [ref=e175]
           - paragraph
-            - link "Read the End User License Agreement" [ref=e177]
+            - link "Read the End User License Agreement" [ref=e176]
           - paragraph
         - paragraph
           - StaticText "Pricing and licensing options are listed on the product buy page."
         - link "See Content Fusion pricing" [ref=e74]
           - StaticText "See Content Fusion pricing"
         - generic
-          - link "Oxygen Feedback" [ref=e178]
+          - link "Oxygen Feedback" [ref=e177]
           - paragraph
           - paragraph
-            - link "Read the End User License Agreement" [ref=e179]
+            - link "Read the End User License Agreement" [ref=e178]
         - generic
           - image "Feedback Cloud"
           - StaticText " "
-          - link "Cloud" [ref=e98]
+          - link "Cloud" [ref=e99]
         - paragraph
           - StaticText "This product offers a cloud-based (SaaS) edition of the Oxygen Feedback commenting platform that is hosted, set up, and maintained on Oxygen servers. The Cloud edition features a very fast start-up process, no software installation is required, and you always have access to the latest version of the software."
         - paragraph
@@ -354,33 +415,42 @@
           - StaticText "See Feedback Cloud pricing"
         - generic
           - image "Feedback Enterprise"
-          - link "Enterprise" [ref=e99]
+          - link "Enterprise" [ref=e100]
         - paragraph
-          - link "Read the End User License Agreement" [ref=e100]
+          - link "Read the End User License Agreement" [ref=e101]
         - paragraph
           - StaticText "This product offers a self-managed edition of the Oxygen Feedback commenting platform that allows you to install the platform software on your own servers for better control over the data. The Enterprise edition also provides the ability to connect to an LDAP directory for authentication."
         - StaticText "Starter AI (AI-ready)"
         - StaticText "€350/month"
         - StaticText "billed annually"
-        - generic [ref=e180] clickable [cursor:pointer]
+        - generic [ref=e179] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e181]
+        - link "read more about Oxygen Feedback Starter (AI-ready)" [ref=e180]
+          - StaticText "read more"
+          - StaticText "about Oxygen Feedback Starter (AI-ready)"
         - StaticText "Team AI (AI-ready)"
         - StaticText "€630/month"
         - StaticText "billed annually"
-        - generic [ref=e182] clickable [cursor:pointer]
+        - generic [ref=e181] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e183]
+        - link "read more about Oxygen Feedback Team (AI-ready)" [ref=e182]
+          - StaticText "read more"
+          - StaticText "about Oxygen Feedback Team (AI-ready)"
         - StaticText "Business AI (AI-ready)"
         - StaticText "€1,890/month"
         - StaticText "billed annually"
-        - generic [ref=e184] clickable [cursor:pointer]
+        - generic [ref=e183] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e185]
+        - link "read more about Oxygen Feedback Business (AI-ready)" [ref=e184]
+          - StaticText "read more"
+          - StaticText "about Oxygen Feedback Business (AI-ready)"
         - StaticText "Corporate AI (AI-ready)"
         - StaticText "Ask"
-        - StaticText "Add to cart"
-        - link "read more" [ref=e186]
+        - generic [ref=e185] clickable [cursor:pointer]
+          - StaticText "Add to cart"
+        - link "read more about Oxygen Feedback Corporate (AI-ready)" [ref=e186]
+          - StaticText "read more"
+          - StaticText "about Oxygen Feedback Corporate (AI-ready)"
         - generic
           - link "Oxygen AI Positron" [ref=e187]
           - paragraph
@@ -402,19 +472,25 @@
         - StaticText "€6,159"
         - generic [ref=e191] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e192]
+        - link "read more about Oxygen Publishing Engine 2-core Enterprise with 1 year Support & Maintenance Pack" [ref=e192]
+          - StaticText "read more"
+          - StaticText "about Oxygen Publishing Engine 2-core Enterprise with 1 year Support & Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "4 Core"
         - StaticText "€10,265"
         - generic [ref=e193] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e194]
+        - link "read more about Oxygen Publishing Engine 4-core Enterprise with 1 year Support & Maintenance Pack" [ref=e194]
+          - StaticText "read more"
+          - StaticText "about Oxygen Publishing Engine 4-core Enterprise with 1 year Support & Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "8 Core"
         - StaticText "€15,397"
         - generic [ref=e195] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e196]
+        - link "read more about Oxygen Publishing Engine 8-core Enterprise with 1 year Support & Maintenance Pack" [ref=e196]
+          - StaticText "read more"
+          - StaticText "about Oxygen Publishing Engine 8-core Enterprise with 1 year Support & Maintenance Pack"
         - paragraph
           - StaticText "Professional"
         - StaticText "Perpetual License & 1-year SMP"
@@ -422,19 +498,25 @@
         - StaticText "€4,737"
         - generic [ref=e197] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e198]
+        - link "read more about Oxygen Publishing Engine 2-core Professional with 1 year Support & Maintenance Pack" [ref=e198]
+          - StaticText "read more"
+          - StaticText "about Oxygen Publishing Engine 2-core Professional with 1 year Support & Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "4 Core"
         - StaticText "€7,896"
         - generic [ref=e199] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e200]
+        - link "read more about Oxygen Publishing Engine 4-core Professional with 1 year Support & Maintenance Pack" [ref=e200]
+          - StaticText "read more"
+          - StaticText "about Oxygen Publishing Engine 4-core Professional with 1 year Support & Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "8 Core"
         - StaticText "€11,844"
         - generic [ref=e201] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e202]
+        - link "read more about Oxygen Publishing Engine 8-core Professional with 1 year Support & Maintenance Pack" [ref=e202]
+          - StaticText "read more"
+          - StaticText "about Oxygen Publishing Engine 8-core Professional with 1 year Support & Maintenance Pack"
         - generic
           - link "Oxygen XML WebHelp" [ref=e203]
           - paragraph
@@ -447,19 +529,25 @@
         - StaticText "€3,543"
         - generic [ref=e205] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e206]
+        - link "read more about Oxygen XML WebHelp 2-core with one year Support and Maintenance Pack" [ref=e206]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML WebHelp 2-core with one year Support and Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "4 Core"
         - StaticText "€5,905"
         - generic [ref=e207] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e208]
+        - link "read more about Oxygen XML WebHelp 4-core with one year Support and Maintenance Pack" [ref=e208]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML WebHelp 4-core with one year Support and Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "8 Core"
         - StaticText "€8,857"
         - generic [ref=e209] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e210]
+        - link "read more about Oxygen XML WebHelp 8-core with one year Support and Maintenance Pack" [ref=e210]
+          - StaticText "read more"
+          - StaticText "about Oxygen XML WebHelp 8-core with one year Support and Maintenance Pack"
         - generic
           - link "Oxygen PDF Chemistry" [ref=e211]
           - paragraph
@@ -472,19 +560,25 @@
         - StaticText "€2,538"
         - generic [ref=e213] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e214]
+        - link "read more about Oxygen PDF Chemistry 2-core License with 1 year Support & Maintenance Pack" [ref=e214]
+          - StaticText "read more"
+          - StaticText "about Oxygen PDF Chemistry 2-core License with 1 year Support & Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "4 Core"
         - StaticText "€4,230"
         - generic [ref=e215] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e216]
+        - link "read more about Oxygen PDF Chemistry 4-core License with 1 year Support & Maintenance Pack" [ref=e216]
+          - StaticText "read more"
+          - StaticText "about Oxygen PDF Chemistry 4-core License with 1 year Support & Maintenance Pack"
         - StaticText "Perpetual License & 1-year SMP"
         - StaticText "8 Core"
         - StaticText "€6,345"
         - generic [ref=e217] clickable [cursor:pointer]
           - StaticText "Add to cart"
-        - link "read more" [ref=e218]
+        - link "read more about Oxygen PDF Chemistry 8-core License with 1 year Support & Maintenance Pack" [ref=e218]
+          - StaticText "read more"
+          - StaticText "about Oxygen PDF Chemistry 8-core License with 1 year Support & Maintenance Pack"
         - generic
           - link "Oxygen Scripting" [ref=e219]
           - paragraph
@@ -492,11 +586,11 @@
           - paragraph
             - link "Read the End User License Agreement" [ref=e220]
         - generic [ref=e221] clickable [cursor:pointer]
-        - link "read more" [ref=e222]
+        - link "read more about Oxygen Scripting 2-core License with 1 year Support & Maintenance Pack" [ref=e222]
         - generic [ref=e223] clickable [cursor:pointer]
-        - link "read more" [ref=e224]
+        - link "read more about Oxygen Scripting 4-core License with 1 year Support & Maintenance Pack" [ref=e224]
         - generic [ref=e225] clickable [cursor:pointer]
-        - link "read more" [ref=e226]
+        - link "read more about Oxygen Scripting 8-core License with 1 year Support & Maintenance Pack" [ref=e226]
 - generic
   - heading "PRODUCTS" [level=3, ref=e2]
   - list
