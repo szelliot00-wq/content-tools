@@ -1,0 +1,17 @@
+# The problem with pausing AI development. Plus, who owns your AI's memory?
+
+Video ID: `_Vqvqbg3s9o`
+
+## Summary
+This episode of IBM's "Mixture of Experts" podcast covers three main topics: calls to slow down AI development amid growing concerns about AI capabilities (sparked by DeepMind's cryptography vulnerability findings and OpenAI's math-solving advances), a proposed industry consortium for AI agent data interoperability, and the rise of AI-powered game-making tools from Roblox and Google. The panel — a staff writer, a chief architect, and a principal research scientist — brings complementary perspectives on the technical, societal, and regulatory dimensions of each story.
+
+## Key insights
+- **Slowing AI is more complicated than it sounds.** Hardware (chips, data centers) is planned years in advance and can't pause the way a training run can, so a lab pause shifts *what* compute is used for, not whether it's used.
+- **Hardware-software co-design creates a feedback loop.** AI helps design better chips; better chips enable better AI. Slowing one side risks slowing the other, and efficiency gains (inference-time scaling, reinforcement learning) mean progress can migrate away from big training runs regardless.
+- **The "when is it safe to speed up?" question has three dimensions.** Derek frames it as mapping societal vulnerabilities to AI "break containment" scenarios. Gabe emphasizes letting human-scale regulatory norms catch up to new use cases. Kaoutar wants independent verification of model capabilities and safety limits built into hardware, not just model weights.
+- **The key AI safety gap is the absence of formal specifications.** In chip design, you never manufacture without checking against written specs. AI lacks that equivalent — we're deploying systems faster than we can formally understand them.
+- **Agent interoperability is the next protocol frontier.** Just as MCP standardized tool access, a new layer is needed to make user-owned "memory" (preferences, context, goals) portable across agents and platforms — separating the data from any one vendor's system.
+- **AI memory management is a hardware problem, not just a software one.** Switching agents means losing the KV cache, so the new agent starts cold. The optimal strategy mirrors classical OS memory hierarchy: keep instructions and active tasks fast, let re-computable data be discarded.
+- **Defaults matter more than features.** Most users never change settings, so the default memory policy (remember everything vs. remember nothing) will shape the experience for the vast majority — the standard should start simple: "remember what I told you, show me what you saved, let me delete it."
+- **Separation of mechanism from policy is the right design principle.** Standards should define *how* to save, move, or delete a memory; individuals should set their own *policy* for what to keep — mirroring a long-standing principle in operating systems design.
+- **AI game-making tools may skip the formative part of creation.** The value in making a game from scratch (learning how systems work, breaking and rebuilding rules) is exactly what AI-assisted generation bypasses, potentially producing a million games that all feel alike.
