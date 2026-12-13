@@ -26,7 +26,7 @@ BASE_URL = "https://szelliot00-wq.github.io/podcast-feed"
 PODCAST_TITLE = "Steve's Daily Digest"
 PODCAST_DESC = "Daily summaries of YouTube videos and articles"
 FEED_MAX_EPISODES = 30
-VOICE = "Samantha"
+VOICE = "Shelley (English (UK))"
 
 YT_SUMMARIES = PROJECT_DIR / "youtube-summarizer/summaries"
 ARTICLE_SUMMARIES = PROJECT_DIR / "summaries/articles"
