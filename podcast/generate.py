@@ -26,11 +26,18 @@ BASE_URL = "https://szelliot00-wq.github.io/podcast-feed"
 PODCAST_TITLE = "Steve's Daily Digest"
 PODCAST_DESC = "Daily summaries of YouTube videos and articles"
 FEED_MAX_EPISODES = 30
-VOICE = "Shelley (English (UK))"
+VOICE = "Karen"  # Australian English female — Shelley/Flo require GUI and fail in launchd
 
 YT_SUMMARIES = PROJECT_DIR / "youtube-summarizer/summaries"
 ARTICLE_SUMMARIES = PROJECT_DIR / "summaries/articles"
 
+sys.path.insert(0, str(PROJECT_DIR))
+from shared import summarizer
+
+
+# ---------------------------------------------------------------------------
+# Summary discovery
+# ---------------------------------------------------------------------------
 
 def get_last_run() -> datetime | None:
     if not LAST_RUN_FILE.exists():
@@ -52,20 +59,20 @@ def find_new_summaries(since: datetime) -> list[dict]:
         if path.name == ".gitkeep":
             continue
         if datetime.fromtimestamp(path.stat().st_mtime) > since:
-            item = _parse_md(path, "youtube")
+            item = _parse_yt_md(path)
             if item:
                 items.append(item)
 
     for path in sorted(ARTICLE_SUMMARIES.glob("*.md")):
         if datetime.fromtimestamp(path.stat().st_mtime) > since:
-            item = _parse_md(path, "article")
+            item = _parse_article_md(path)
             if item:
                 items.append(item)
 
     return items
 
 
-def _parse_md(path: Path, source: str) -> dict | None:
+def _parse_yt_md(path: Path) -> dict | None:
     try:
         content = path.read_text(encoding="utf-8")
     except OSError:
@@ -74,10 +81,52 @@ def _parse_md(path: Path, source: str) -> dict | None:
     if not lines:
         return None
     title = lines[0].lstrip("# ").strip()
-    return {"title": title, "content": content, "source": source}
+    creator_id = path.parent.name
+    creator_name = creator_id.replace("-", " ").title()
+    return {"title": title, "content": content, "source": "youtube", "creator": creator_name}
 
 
-def _md_to_speech(md: str) -> str:
+def _parse_article_md(path: Path) -> dict | None:
+    try:
+        content = path.read_text(encoding="utf-8")
+    except OSError:
+        return None
+    lines = content.splitlines()
+    if not lines:
+        return None
+    title = lines[0].lstrip("# ").strip()
+    source_domain = ""
+    m = re.search(r'^Source:\s+https?://(?:www\.)?([^/\n]+)', content, re.MULTILINE)
+    if m:
+        source_domain = m.group(1)
+    return {"title": title, "content": content, "source": "article", "creator": source_domain}
+
+
+# ---------------------------------------------------------------------------
+# Claude rewrite pass
+# ---------------------------------------------------------------------------
+
+_REWRITE_TEMPLATE = """Rewrite the following summary as natural spoken audio for a daily podcast digest.
+
+Title: {title}
+Source: {creator}
+
+{{content}}
+
+Write 3 to 5 sentences of flowing conversational prose. No bullet points, no headers, no markdown.
+Weave the key insights into the narrative naturally. Use contractions and varied sentence length.
+Do not start with "In this video" or "This article" — vary your openers.
+Do not mention URLs, video IDs, or source metadata.
+Output only the spoken text, nothing else."""
+
+
+def rewrite_for_speech(title: str, creator: str, content: str) -> str | None:
+    template = _REWRITE_TEMPLATE.format(title=title, creator=creator or "unknown")
+    result = summarizer.summarize(content[:6000], template)
+    return result.strip() if result else None
+
+
+def _md_to_speech_fallback(md: str) -> str:
     text = re.sub(r'^(Video ID:|Source:).*$', '', md, flags=re.MULTILINE)
     text = re.sub(r'https?://\S+', '', text)
     text = re.sub(r'^#{1,6}\s+(.*)', r'\1.', text, flags=re.MULTILINE)
@@ -88,34 +137,84 @@ def _md_to_speech(md: str) -> str:
     return text.strip()
 
 
-def build_episode_text(items: list[dict], date_label: str) -> str:
+# ---------------------------------------------------------------------------
+# Episode assembly
+# ---------------------------------------------------------------------------
+
+def _item_transition(index: int, total: int) -> str:
+    if total == 1:
+        return ""
+    if index == 0:
+        return "First up,"
+    if index == total - 1:
+        return "And finally,"
+    return "Up next,"
+
+
+def build_episode_text(items: list[dict], date_label: str, day_of_week: str) -> str:
     yt = [i for i in items if i["source"] == "youtube"]
     articles = [i for i in items if i["source"] == "article"]
 
-    parts: list[str] = [
-        f"Steve's Daily Digest for {date_label}. "
-        f"{len(items)} item{'s' if len(items) != 1 else ''} today."
-    ]
+    parts: list[str] = []
+
+    total = len(items)
+    parts.append(
+        f"Good morning. It's {day_of_week}, {date_label}. "
+        f"Your daily digest has {total} item{'s' if total != 1 else ''} today."
+    )
 
     if yt:
-        parts.append(f"YouTube summaries. {len(yt)} video{'s' if len(yt) != 1 else ''}.")
-        for i, item in enumerate(yt, 1):
-            parts.append(item["title"] + ".")
-            parts.append(_md_to_speech(item["content"]))
-            if i < len(yt):
-                parts.append("Next.")
+        if len(yt) == 1:
+            parts.append("One video for you today.")
+        else:
+            parts.append(f"{len(yt)} videos to cover.")
+
+        for i, item in enumerate(yt):
+            transition = _item_transition(i, len(yt))
+            creator = item.get("creator", "")
+            attribution = f"{transition} {item['title']}, from {creator}." if creator else f"{transition} {item['title']}."
+            attribution = attribution.strip()
+
+            print(f"  Rewriting for speech: {item['title'][:50]}...")
+            spoken = rewrite_for_speech(item["title"], creator, item["content"])
+            if not spoken:
+                print(f"    Claude unavailable — using fallback")
+                spoken = _md_to_speech_fallback(item["content"])
+
+            parts.append(f"{attribution}\n\n{spoken}")
 
     if articles:
-        parts.append(f"Articles. {len(articles)} article{'s' if len(articles) != 1 else ''}.")
-        for i, item in enumerate(articles, 1):
-            parts.append(item["title"] + ".")
-            parts.append(_md_to_speech(item["content"]))
-            if i < len(articles):
-                parts.append("Next.")
+        if yt:
+            parts.append("Now for the articles.")
 
-    parts.append("That's all for today.")
+        if len(articles) == 1:
+            parts.append("One article today.")
+        else:
+            parts.append(f"{len(articles)} articles.")
+
+        for i, item in enumerate(articles):
+            transition = _item_transition(i, len(articles))
+            creator = item.get("creator", "")
+            attribution = f"{transition} {item['title']}."
+            if creator:
+                attribution = f"{transition} {item['title']}, from {creator}."
+            attribution = attribution.strip()
+
+            print(f"  Rewriting for speech: {item['title'][:50]}...")
+            spoken = rewrite_for_speech(item["title"], creator, item["content"])
+            if not spoken:
+                print(f"    Claude unavailable — using fallback")
+                spoken = _md_to_speech_fallback(item["content"])
+
+            parts.append(f"{attribution}\n\n{spoken}")
+
+    parts.append("That's your digest for today. Enjoy your walk.")
     return "\n\n".join(parts)
 
+
+# ---------------------------------------------------------------------------
+# Audio generation
+# ---------------------------------------------------------------------------
 
 def get_audio_duration(path: Path) -> int:
     try:
@@ -155,6 +254,10 @@ def generate_audio(text: str, output_m4a: Path) -> bool:
         txt.unlink(missing_ok=True)
         aiff.unlink(missing_ok=True)
 
+
+# ---------------------------------------------------------------------------
+# Feed management
+# ---------------------------------------------------------------------------
 
 def _xml_escape(s: str) -> str:
     return (
@@ -217,6 +320,10 @@ def prune_old_audio(keep_episodes: list[dict]) -> None:
             print(f"  Pruned old audio: {f.name}")
 
 
+# ---------------------------------------------------------------------------
+# Entry point
+# ---------------------------------------------------------------------------
+
 def run() -> int:
     if not PODCAST_REPO.exists():
         print(f"podcast-feed repo not found at {PODCAST_REPO} — skipping", file=sys.stderr)
@@ -239,13 +346,14 @@ def run() -> int:
 
     date_slug = now.strftime("%Y-%m-%d")
     date_label = now.strftime("%B %-d")
+    day_of_week = now.strftime("%A")
     pub_date = now.strftime("%a, %d %b %Y %H:%M:%S +0000")
     filename = f"{date_slug}.m4a"
 
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     audio_path = AUDIO_DIR / filename
 
-    text = build_episode_text(items, date_label)
+    text = build_episode_text(items, date_label, day_of_week)
     if not generate_audio(text, audio_path):
         return 1
 
@@ -253,7 +361,7 @@ def run() -> int:
     duration = get_audio_duration(audio_path)
 
     episode = {
-        "title": f"{date_label} — {len(items)} item{'s' if len(items) != 1 else ''}",
+        "title": f"{day_of_week}, {date_label} — {len(items)} item{'s' if len(items) != 1 else ''}",
         "date": date_slug,
         "pub_date": pub_date,
         "filename": filename,
