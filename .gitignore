@@ -8,3 +8,4 @@ dist/
 build/
 .DS_Store
 cron.log
+podcast/.last_run

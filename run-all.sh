@@ -202,6 +202,29 @@ fi
 close_browsers
 
 # ---------------------------------------------------------------------------
+# Podcast
+# ---------------------------------------------------------------------------
+
+echo ""
+echo "=== Podcast ==="
+PODCAST_REPO="$HOME/Claude-projects/podcast-feed"
+if "$PYTHON" "$REPO/podcast/generate.py"; then
+    if [ -d "$PODCAST_REPO" ]; then
+        git -C "$PODCAST_REPO" add -A
+        if ! git -C "$PODCAST_REPO" diff --staged --quiet; then
+            git -C "$PODCAST_REPO" commit -m "Auto: podcast $(date +%Y-%m-%d)"
+            git -C "$PODCAST_REPO" pull --rebase
+            git -C "$PODCAST_REPO" push
+            echo "=== Podcast: published ==="
+        else
+            echo "=== Podcast: no new content ==="
+        fi
+    fi
+else
+    echo "=== Podcast: generation failed (non-fatal) ==="
+fi
+
+# ---------------------------------------------------------------------------
 # Report
 # ---------------------------------------------------------------------------
 
