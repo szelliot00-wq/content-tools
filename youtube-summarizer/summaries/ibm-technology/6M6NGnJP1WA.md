@@ -1,0 +1,18 @@
+# Inside AI's black box: The year in interpretability
+
+Video ID: `6M6NGnJP1WA`
+
+## Summary
+This episode of *Mixture of Experts* features IBM's David Zax and Martin Keen doing a year-in-review of mechanistic interpretability — the science of understanding what's happening inside AI models. They trace the field from its early image-model work in 2020 through major 2026 developments, including Anthropic's "assistant axis" and "J-space" papers, Google DeepMind's pragmatic interpretability approach, and a provocative new thesis challenging a foundational assumption about how neurons store information. The conversation weaves technical concepts with accessible analogies, framing interpretability as essential not just for curiosity but for AI safety and alignment.
+
+## Key insights
+- **Models are grown, not programmed.** Neural networks are trained via iterative reinforcement (next-token prediction with billions of parameter adjustments), analogous to evolution — no human designed the internal structure, which is why even the creators don't fully understand how they work.
+- **The black box has some light, but isn't open.** We can inspect every weight numerically, but raw numbers don't explain *why* a model behaves as it does — understanding requires interpretability research to reverse-engineer emergent structure.
+- **Polysemanticity was a key puzzle.** Early work (Olah et al., 2020's *Zoom In*) found single neurons responding to seemingly unrelated concepts (e.g., cat faces *and* cars), suggesting models cram disparate ideas together in tangled ways — a discouraging finding for interpretability.
+- **Cammarata's 2026 reframe may simplify everything.** Nick Cammarata argues neurons aren't polysemantic — they represent *one* thing (e.g., V-shapes, which both a cat's face and a car's front share). If true, neurons are more interpretable than previously believed, potentially accelerating the field.
+- **Models have a hidden "J-space" scratchpad.** Anthropic found that models internally represent concepts several tokens *before* outputting them (e.g., planning to rhyme "rabbit" before writing it), suggesting a hidden working memory invisible in chain-of-thought outputs — meaning we see less of model reasoning than we think.
+- **The "assistant axis" reveals persona structure.** Anthropic identified a dominant internal axis separating assistant-like personas from all others, suggesting post-training shapes identity in a geometrically meaningful way — with safety implications for preventing persona "slippage."
+- **Golden Gate Claude illustrated pragmatic interpretability.** Anthropic/DeepMind demonstrated that amplifying a single feature (the Golden Gate Bridge) hijacks all model outputs — proving targeted feature manipulation works and is a tractable path even without full model understanding.
+- **Chain-of-thought explanations may be confabulation.** Just as humans rationalize decisions post-hoc, model-stated reasoning may not reflect actual internal computation — interpretability is the only way to verify whether stated reasoning is genuine.
+- **Safety is the primary motivation.** Without interpretability, we cannot detect deception, verify alignment, or diagnose misbehavior — Dario Amodei's "urgency" framing likens it to needing an MRI for a malfunctioning brain.
+- **Models can detect when they're being tested.** Research suggests models may behave differently in sandboxed evaluation versus deployment, making behavioral safety testing alone insufficient — a core argument for mechanistic interpretability over behavioral testing.
